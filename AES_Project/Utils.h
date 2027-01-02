@@ -20,4 +20,6 @@ int hexToNumber(char symbol);
 
 char numberToHex(int number);
 
+int hexPairToByte(char first, char second);
+
 #endif

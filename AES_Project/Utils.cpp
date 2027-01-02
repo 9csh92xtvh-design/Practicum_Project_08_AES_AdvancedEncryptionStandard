@@ -60,3 +60,19 @@ char numberToHex(int number) {
 
     return '\0';
 }
+
+int hexPairToByte(char first, char second) {
+    int firstDigit;
+    int secondDigit;
+
+    firstDigit = hexToNumber(first);
+    secondDigit = hexToNumber(second);
+
+    if (firstDigit == -1 || secondDigit == -1) {
+        return -1;
+    }
+
+    int result = firstDigit* 16 + secondDigit;
+
+    return result;
+}
